@@ -29,7 +29,7 @@ Oddinary 서비스의 데이터베이스 구조를 정의한 ERD
 | `behavior_events` | 사용자 행동 이벤트 기록 | event_id, event_type |
 | `orders` | 콘텐츠 주문 및 결제 상태 관리 | payment_id, user_id, content_id |
 | `payment_history` | 결제 상태 변경 이력 관리 | id, payment_id, status |
-| `reservations` | 콘텐츠 결 정보 관리 | id, payment_id, status |
+| `reservations` | 콘텐츠 결제 정보 관리 | id, payment_id, status |
 | `reviews` | 콘텐츠 리뷰 및 평점 관리 | id, user_id, content_id |
 
 ---
