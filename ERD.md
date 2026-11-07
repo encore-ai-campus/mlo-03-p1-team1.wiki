@@ -5,7 +5,7 @@
 
 Oddinary 서비스의 데이터베이스 구조를 정의한 ERD
 
-사용자 정보, 문화 콘텐츠, 찜, 리뷰, 사용자 행동 기록, 주문, 결제 데이터를 관리하기 위한 테이블과 관계를 나타냄
+사용자 정보, 문화 콘텐츠, 찜, 리뷰, 사용자 행동 기록, 주문, 결제 및 예약 데이터를 관리하기 위한 테이블과 관계를 나타냄
 
 ---
 
@@ -29,7 +29,7 @@ Oddinary 서비스의 데이터베이스 구조를 정의한 ERD
 | `behavior_events` | 사용자 행동 이벤트 기록 | event_id, event_type |
 | `orders` | 콘텐츠 주문 및 결제 상태 관리 | payment_id, user_id, content_id |
 | `payment_history` | 결제 상태 변경 이력 관리 | id, payment_id, status |
-| `reservations` | 콘텐츠 결제 정보 관리 | id, payment_id, user_id |
+| `reservations` | 콘텐츠 예약 정보 관리 | id, payment_id, user_id |
 | `reviews` | 콘텐츠 리뷰 및 평점 관리 | id, user_id, content_id |
 
 ---
@@ -56,7 +56,7 @@ Oddinary 서비스의 데이터베이스 구조를 정의한 ERD
 
 - **orders**: 주문 정보, 결제 금액 및 결제 상태 관리
 - **payment_history**: 결제 상태 변경 및 취소 금액 등의 이력 저장
-- **reservations**: 결제 정보 및 상태 관리
+- **reservations**: 예약 정보 및 상태 관리(추후 예약 관련 제도 도입 예정)
 ---
 
 ## 5. 테이블 간 관계
@@ -69,7 +69,7 @@ Oddinary 서비스의 데이터베이스 구조를 정의한 ERD
 | `users` → `orders` | 사용자별 주문 정보 관리 |
 | `contents` → `orders` | 콘텐츠별 주문 정보 연결 |
 | `orders` → `payment_history` | 주문에 연결된 결제 이력 관리 |
-| `orders` → `reservations` | 결제 ID를 통한 결제 정보 연결 |
+| `orders` → `reservations` | 결제 ID를 통한 예약 정보 연결 |
 | `users` / `contents` → `reviews` | 사용자 및 콘텐츠별 리뷰 관리 |
 
 ---
@@ -84,7 +84,7 @@ Oddinary 서비스의 데이터베이스 구조를 정의한 ERD
 | 4 | 찜 및 리뷰 | bookmarks, reviews에 사용자 활동 정보 저장 |
 | 5 | 행동 기록 | behavior_events에 사용자 행동 이벤트 기록 |
 | 6 | 주문 및 결제 이력 | orders, payment_history에서 주문 및 결제 이력 관리 |
-| 7 | 결제 | reservations에서 결제 정보 및 상태 관리 |
+| 7 | 예약 | reservations에서 예약 정보 및 상태 관리 |
 
 ---
 
@@ -98,4 +98,3 @@ Oddinary 서비스의 데이터베이스 구조를 정의한 ERD
 
 - **bookmarks**: user_id와 content_id를 복합 기본 키로 사용
 - **behavior_events**: user_id와 content_id는 NULL 허용(미 로그인 사용자)
-- 주문과 결제 이력 : 주문과 결제 이력을 연결하여 데이터 관리
