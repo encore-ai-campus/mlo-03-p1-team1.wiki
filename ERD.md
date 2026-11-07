@@ -83,7 +83,7 @@ Oddinary 서비스의 데이터베이스 구조를 정의한 ERD
 | 3 | 콘텐츠 조회 | contents에서 문화 콘텐츠 정보 조회 |
 | 4 | 찜 및 리뷰 | bookmarks, reviews에 사용자 활동 정보 저장 |
 | 5 | 행동 기록 | behavior_events에 사용자 행동 이벤트 기록 |
-| 6 | 주문 및 결제 이 | orders, payment_history에서 주문 및 결제 이력 관리 |
+| 6 | 주문 및 결제 이력 | orders, payment_history에서 주문 및 결제 이력 관리 |
 | 7 | 결제 | reservations에서 결제 정보 및 상태 관리 |
 
 ---
