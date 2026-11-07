@@ -98,4 +98,4 @@ Oddinary 서비스의 데이터베이스 구조를 정의한 ERD
 
 - **bookmarks**: user_id와 content_id를 복합 기본 키로 사용
 - **behavior_events**: user_id와 content_id는 NULL 허용(미 로그인 사용자)
-- 결제 이력 및 결제 : 주문, 결제 이력을 결제와 연결하여 데이터 관리
+- 주문과 결제 이력 : 주문과 결제 이력을 연결하여 데이터 관리
