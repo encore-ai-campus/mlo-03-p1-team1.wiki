@@ -7,10 +7,12 @@ Oddinary 서비스의 데이터베이스 구조를 정의한 ERD
 
 사용자 정보, 문화 콘텐츠, 찜, 리뷰, 사용자 행동 기록, 주문, 결제 및 예약 데이터를 관리하기 위한 테이블과 관계를 나타냄
 
-## 2. ERD 다이어그램
+---
 
-<img width="1920" height="1540" alt="Image" src="https://github.com/user-attachments/assets/d57ebe33-b78b-470b-9194-f9500e460855" />
- <br />
+## 2. ERD 다이어그램
+<img width="900" alt="ERD" src="ttps://github.com/user-attachments/assets/d57ebe33-b78b-470b-9194-f9500e460855" />
+
+---
 
 ## 3. 주요 테이블
 
