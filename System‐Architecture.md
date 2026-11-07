@@ -6,14 +6,14 @@
 Oddinary 서비스의 전체 시스템 구성 및 데이터 처리 흐름
 
 - **Nginx, HAProxy, FastAPI**: 웹 서비스 및 API 요청 처리
-- **MariaDB, MongoDB**: 서비스 데이터 저장 및 관리
+- **MariaDB, MongoDB**: 서비스 데이터 및 이벤트 로그 저장 및 관리
 - **Grafana Alloy, Loki, Prometheus, Grafana**: 로그 수집 및 모니터링
 
 ## 2. 시스템 아키텍처
 
 
-<a href="https://github.com/user-attachments/assets/341a757a-7ed2-4935-8812-ac6937f6def2">
-  <img src="https://github.com/user-attachments/assets/341a757a-7ed2-4935-8812-ac6937f6def2" width="900" alt="System Architecture" />
+<a href="https://github.com/user-attachments/assets/27678f0d-5207-44c6-8f6d-eab6df8c4b7f">
+  <img src="https://github.com/user-attachments/assets/27678f0d-5207-44c6-8f6d-eab6df8c4b7f" width="900" alt="System Architecture" />
 </a>
 
 ## 3. 서버 구성
@@ -62,5 +62,5 @@ Oddinary 서비스의 전체 시스템 구성 및 데이터 처리 흐름
 
 - **로드 밸런싱**: HAProxy를 통한 FastAPI 서버 2대 요청 분산
 - **DB 이중화**: MariaDB Master/Slave 기반 읽기·쓰기 분리
-- **데이터 관리**: MariaDB와 MongoDB를 활용한 데이터 저장
+- **이벤트 로그**: MongoDB에 원본 저장 및 FastAPI의 이벤트 로그 사용
 - **통합 모니터링**: Grafana 기반 로그 및 메트릭 시각화
