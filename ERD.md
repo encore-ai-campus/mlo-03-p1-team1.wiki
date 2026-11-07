@@ -11,7 +11,7 @@ Oddinary 서비스의 데이터베이스 구조를 정의한 ERD
 
 ## 2. ERD 다이어그램
 
-<a href="ERD_https://github.com/user-attachments/assets/d57ebe33-b78b-470b-9194-f9500e460855"">
+<a>
   <img src="ERD_https://github.com/user-attachments/assets/d57ebe33-b78b-470b-9194-f9500e460855"" width="900" alt="ERD" />
 </a>
 
