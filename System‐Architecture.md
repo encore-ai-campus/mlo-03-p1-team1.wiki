@@ -12,8 +12,8 @@ Oddinary 서비스의 전체 시스템 구성 및 데이터 처리 흐름
 ## 2. 시스템 아키텍처
 
 
-<a href="https://github.com/user-attachments/assets/27678f0d-5207-44c6-8f6d-eab6df8c4b7f">
-  <img src="https://github.com/user-attachments/assets/27678f0d-5207-44c6-8f6d-eab6df8c4b7f" width="900" alt="System Architecture" />
+<a href="https://github.com/user-attachments/assets/530fb772-7282-4c2b-9db7-f9d11290df06">
+  <img src="https://github.com/user-attachments/assets/530fb772-7282-4c2b-9db7-f9d11290df06" width="900" alt="System Architecture" />
 </a>
 
 ## 3. 서버 구성
