@@ -23,15 +23,15 @@ Oddinary 서비스의 데이터베이스 구조를 정의한 ERD
 
 | 테이블명 | 설명 | 주요 컬럼 |
 |---|---|---|
-| `users` | 사용자 계정 및 선호 정보 관리 | id, email, categories, tags, survey_completed |
+| `users` | 사용자 계정 및 선호 정보 관리 | id, email, categories, tags, survey_completed 등 |
 | `auth_sessions` | 로그인 세션 관리 | token_hash, user_id, expires_at |
-| `contents` | 문화 콘텐츠 정보 관리 | id, title, category, region, price |
+| `contents` | 문화 콘텐츠 정보 관리 | id, title, category, region, price 등 |
 | `bookmarks` | 사용자 찜 목록 관리 | user_id, content_id, created_at |
-| `behavior_events` | 사용자 행동 이벤트 기록 | event_id, event_type, user_id, content_id |
-| `orders` | 콘텐츠 주문 및 결제 상태 관리 | payment_id, user_id, content_id, amount, status |
-| `payment_history` | 결제 상태 변경 이력 관리 | id, payment_id, status, amount |
-| `reservations` | 콘텐츠 예약 정보 관리 | id, payment_id, user_id, content_id, status |
-| `reviews` | 콘텐츠 리뷰 및 평점 관리 | id, user_id, content_id, rating, body |
+| `behavior_events` | 사용자 행동 이벤트 기록 | event_id, event_type, user_id, content_id 등 |
+| `orders` | 콘텐츠 주문 및 결제 상태 관리 | payment_id, user_id, content_id, amount, status 등 |
+| `payment_history` | 결제 상태 변경 이력 관리 | id, payment_id, status, amount 등 |
+| `reservations` | 콘텐츠 예약 정보 관리 | id, payment_id, user_id, content_id, status 등 |
+| `reviews` | 콘텐츠 리뷰 및 평점 관리 | id, user_id, content_id, rating, body 등 |
 
 
 ---
