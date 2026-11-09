@@ -88,9 +88,9 @@ Oddinary 서비스의 전체 시스템 구성 및 데이터 처리 흐름
 - Round Robin 알고리즘을 적용하여 API 요청을 두 서버에 분산했습니다.
 - Health Check를 통해 서버 상태를 확인하고, 한 서버에 장애가 발생해도 정상 서버로 요청을 전달할 수 있도록 구성했습니다.
 
-<img width="701" height="117" alt="haproxy_failover" src="https://github.com/user-attachments/assets/f994b15e-4ddb-40b7-96a5-ce5b9cd6fd8e" />
-
 <img width="696" height="113" alt="haproxy_normal" src="https://github.com/user-attachments/assets/050d9903-7a63-4119-97e1-736ba1f3206b" />
+
+<img width="701" height="117" alt="haproxy_failover" src="https://github.com/user-attachments/assets/f994b15e-4ddb-40b7-96a5-ce5b9cd6fd8e" />
 
 ### 5.5 MariaDB Master/Slave Replication 구성
 
