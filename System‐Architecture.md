@@ -90,7 +90,11 @@ Oddinary 서비스의 전체 시스템 구성 및 데이터 처리 흐름
 
 <img width="696" height="113" alt="haproxy_normal" src="https://github.com/user-attachments/assets/050d9903-7a63-4119-97e1-736ba1f3206b" />
 
+Health Check를 통해 서버 상태 확인 (300개 요청 부하 분산)
+
 <img width="701" height="117" alt="haproxy_failover" src="https://github.com/user-attachments/assets/f994b15e-4ddb-40b7-96a5-ce5b9cd6fd8e" />
+
+한 서버에 장애 발생해도 정상 서버로 요청을 전달 (100개 추가 요청)
 
 ### 5.5 MariaDB Master/Slave Replication 구성
 
